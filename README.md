@@ -4,23 +4,6 @@
 
 Umeed is a warm, trustworthy, community-driven web application for reporting and finding missing people, with a special protective focus on missing children.
 
-## 🚀 Quick Start Instructions
-
-To run Umeed on your local machine:
-
-1. **Open your terminal** and navigate to the project directory:
-   ```bash
-   cd C:\Users\ASUS\.gemini\antigravity\scratch\umeed
-   ```
-
-2. **Start the local development server**:
-   ```bash
-   npm run dev
-   ```
-
-3. **Open in Browser**:
-   Navigate to [http://localhost:5173](http://localhost:5173) in your browser.
-
 ## 🌟 Main Features
 
 - 🕊️ **Logo & Visual Identity**: Integrated Umeed logo branding.
